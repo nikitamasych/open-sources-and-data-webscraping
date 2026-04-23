@@ -1,0 +1,4 @@
+2026-04-23 13:55:03,624 | INFO | Source: https://index.minfin.com.ua/ua/markets/fuel/dt/
+2026-04-23 13:55:03,624 | INFO | Records collected: 44
+2026-04-23 13:55:03,624 | INFO | Saved CSV: /Users/nikitamasych/University/open-sources-data-scraping/lab3/data/lab3.csv
+2026-04-23 13:55:03,624 | INFO | Execution time: 0.85 seconds
