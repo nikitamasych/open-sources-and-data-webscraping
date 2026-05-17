@@ -1,0 +1,8 @@
+2026-04-23 14:12:48,797 | INFO | Source: https://bank.gov.ua/NBU_Exchange/exchange_site
+2026-04-23 14:12:48,797 | INFO | Records collected: 82
+2026-04-23 14:12:48,797 | INFO | Saved CSV: /Users/nikitamasych/University/open-sources-data-scraping/lab3/data/lab4.csv
+2026-04-23 14:12:48,798 | INFO | Execution time: 0.30 seconds
+2026-05-17 17:49:14,042 | INFO | Source: https://bank.gov.ua/NBU_Exchange/exchange_site
+2026-05-17 17:49:14,043 | INFO | Records collected: 89
+2026-05-17 17:49:14,043 | INFO | Saved CSV: /Users/nikitamasych/University/open-sources-and-data-webscraping/lab3-8/data/lab4.csv
+2026-05-17 17:49:14,043 | INFO | Execution time: 0.32 seconds
